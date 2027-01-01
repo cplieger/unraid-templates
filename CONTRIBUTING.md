@@ -11,7 +11,7 @@ The [shared rules](https://github.com/escarcelle/.github/blob/dev/CONTRIBUTING.m
 
 ## Checks
 
-Run `python3 scripts/validate.py` before you push. It needs only Python 3. CI runs it only in the Publish workflow, so the local check in the shared rules does not cover it.
+Run `python3 scripts/validate.py` before you push. It needs only Python 3. CI runs it with every request, through `tests/shell/run.sh`, and a merge waits for it.
 
 ## Releases
 
