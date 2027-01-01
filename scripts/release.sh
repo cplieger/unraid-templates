@@ -5,7 +5,7 @@
 # assets: it is the changelog of the template set.
 set -euo pipefail
 
-REPO="${GITHUB_REPOSITORY:-cplieger/unraid-templates}"
+REPO="${GITHUB_REPOSITORY:-escarcelle/unraid-templates}"
 # What CA and an install read: the templates, the profile and the icon PNGs
 # their URLs name. A CI, script, doc or icon-source change ships nothing.
 SHIPPED=(templates ca_profile.xml icon.png ':(glob)icons/*.png')
@@ -43,7 +43,7 @@ else
   esac
 fi
 
-notes="$(printf '## %s\n\n%s\n' "$next" "$(sed 's/^/- /' <<<"$subjects")")"
+notes="$(printf '## %s\n\n%s\n' "$next" "- ${subjects//$'\n'/$'\n- '}")"
 echo "release: ${last:-<none>} -> $next ($bump)"
 
 if [ "${DRY_RUN:-0}" = "1" ]; then

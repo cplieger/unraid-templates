@@ -1,6 +1,6 @@
 # Contributing to unraid-templates
 
-The [shared rules](https://github.com/cplieger/.github/blob/main/CONTRIBUTING.md) for commits, releases, synced files and checks apply here.
+The [shared rules](https://github.com/escarcelle/.github/blob/dev/CONTRIBUTING.md) for commits and checks apply here, with one difference: this repository has no `dev`. Open your request into `main`. [Releases](#releases) below says when a version comes out.
 
 ## Rules
 

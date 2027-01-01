@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+# Where Community Apps knows this repository from. GitHub serves it there since it moved.
 RAW = 'https://raw.githubusercontent.com/cplieger/unraid-templates/main/'
 IMAGE_OWNER = 'cplieger/'
 REQUIRED = (
