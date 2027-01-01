@@ -1,6 +1,6 @@
 # unraid-templates
 
-[![License](https://img.shields.io/github/license/cplieger/unraid-templates)](LICENSE)
+[![License](https://img.shields.io/github/license/escarcelle/unraid-templates)](LICENSE)
 
 These are the Unraid templates for four open-source container apps by cplieger. Install any of them from your server's Apps tab. Unraid fills in the image, the folders and the defaults, and you add the one or two values each app needs. The templates are licensed under Apache-2.0, and each app keeps its own license.
 
@@ -31,7 +31,7 @@ Those updates include new major versions. Before you update across one, read the
 
 ## Support
 
-A problem with an app goes to that app's issue tracker, which the Support link of its template opens. That includes an app that starts but does the wrong thing, or a log line you do not understand. A problem with a template itself goes to [this repository's issues](https://github.com/cplieger/unraid-templates/issues), for example a wrong default, a missing field or a bad path.
+A problem with an app goes to that app's issue tracker, which the Support link of its template opens. That includes an app that starts but does the wrong thing, or a log line you do not understand. A problem with a template itself goes to [this repository's issues](https://github.com/escarcelle/unraid-templates/issues), for example a wrong default, a missing field or a bad path.
 
 ## Contributing
 
